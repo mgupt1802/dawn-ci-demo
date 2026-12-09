@@ -1,0 +1,11 @@
+[Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document]
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:body>
+    <w:p>
+      <w:r>
+        <w:t>A teams CI is painfully slow. Every PR takes about 18 minutes to build the Docker image. The image is over 1 GB. Security scans show multiple critical vulnerabilities. They need the pipeline fixed so normal cached builds finish under 4 minutes. Clean builds under 6 minutes. Zero critical CVEs in the final image. An SBOM generated as an artifact. Deliver the updated Dockerfile, GitHub Actions workflow, and a short note with before and after numbers.</w:t>
+      </w:r>
+    </w:p>
+  </w:body>
+</w:document>

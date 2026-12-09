@@ -1,0 +1,3 @@
+# Opening Goal Document
+
+A teams CI is painfully slow. Every PR takes about 18 minutes to build the Docker image. The image is over 1 GB. Security scans show multiple critical vulnerabilities. They need the pipeline fixed so normal cached builds finish under 4 minutes. Clean builds under 6 minutes. Zero critical CVEs in the final image. An SBOM generated as an artifact. Deliver the updated Dockerfile, GitHub Actions workflow, and a short note with before and after numbers.

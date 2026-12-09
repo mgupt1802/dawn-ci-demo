@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: |
+          docker build -t dawn-ci-demo:${{ github.sha }} .
+
+      - name: Run tests in container
+        run: |
+          docker run --rm dawn-ci-demo:${{ github.sha }} npm test
+
+      - name: Run extended test suite (simulates real CI workload)
+        run: |
+          for i in {1..5}; do
+            echo "Running test iteration $i/5..."
+            docker run --rm dawn-ci-demo:${{ github.sha }} npm test
+          done
+
+      - name: Scan for vulnerabilities
+        run: |
+          echo "Skipping vulnerability scan - not configured"
+
+      - name: Generate SBOM
+        run: |
+          echo "Skipping SBOM generation - not configured"
