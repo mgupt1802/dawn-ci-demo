@@ -45,10 +45,10 @@
 - [ ] Docker Desktop running (whale icon steady in menu bar)
 - [ ] Trivy installed: `brew install trivy`
 - [ ] Docker in PATH: `export PATH="/Applications/Docker.app/Contents/Resources/bin:$PATH"`
-- [ ] GitHub repo created: `https://github.com/mgupt1802/dawn-ci-demo` (Public, NO README)
+- [ ] GitHub repo created: `https://github.com/<YOUR-USER>/<YOUR-REPO>` (Public, NO README)
 - [ ] WebStorm: `01-original-broken/` as main project, `02-fixed-code/` as reference (2nd window)
 - [ ] Terminal ready with PATH set
-- [ ] GitHub Actions tab open: https://github.com/mgupt1802/dawn-ci-demo/actions
+- [ ] GitHub Actions tab open: https://github.com/<YOUR-USER>/<YOUR-REPO>/actions
 
 ### Recording Environment
 - [ ] Dock on LEFT or RIGHT (not bottom), auto-hide OFF
@@ -64,7 +64,7 @@
 ### Input Files Ready (NOT OPEN)
 - [ ] `01-original-broken/` folder ready to load on camera
 - [ ] `02-fixed-code/` folder ready as reference
-- [ ] GitHub repo: `https://github.com/mgupt1802/dawn-ci-demo` (Public, NO README)
+- [ ] GitHub repo: `https://github.com/<YOUR-USER>/<YOUR-REPO>` (Public, NO README)
 
 ---
 
@@ -118,7 +118,7 @@ git init
 git add .
 git commit -m "Baseline: broken single-stage Dockerfile"
 git branch -M main
-git remote add origin https://github.com/mgupt1802/dawn-ci-demo.git
+git remote add origin https://github.com/<YOUR-USER>/<YOUR-REPO>.git
 git push -u origin main
 ```
 
@@ -293,7 +293,7 @@ git commit -m "Fix: Node 24 Alpine, production deps, GHA cache, Trivy gate, SBOM
 git push origin main
 ```
 
-**Watch GitHub Actions:** https://github.com/mgupt1802/dawn-ci-demo/actions
+**Watch GitHub Actions:** https://github.com/<YOUR-USER>/<YOUR-REPO>/actions
 
 > "Watch — the deps layer is pulled from cache (mode=max). Tests run first in source. Build uses cached deps layer. Health check passes. Trivy scans... zero critical CVEs, gate passes. SBOM uploaded. Total time: ~2 minutes cached."
 

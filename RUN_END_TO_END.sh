@@ -45,9 +45,9 @@ git init
 git add .
 git commit -m "Baseline: broken single-stage Dockerfile"
 git branch -M main
-git remote add origin https://github.com/mgupt1802/dawn-ci-demo.git
+git remote add origin https://github.com/<YOUR-USER>/<YOUR-REPO>.git
 git push -u origin main
-echo "  Watch CI: https://github.com/mgupt1802/dawn-ci-demo/actions"
+echo "  Watch CI: https://github.com/<YOUR-USER>/<YOUR-REPO>/actions"
 echo ""
 
 # ------------------------------------------------------------------
@@ -210,7 +210,7 @@ echo "[4] Phase 3: Pushing fixed version..."
 git add .
 git commit -m "Fix: Node 24 Alpine, production deps, GHA cache, Trivy gate, SBOM"
 git push origin main
-echo "  Watch Actions: https://github.com/mgupt1802/dawn-ci-demo/actions"
+echo "  Watch Actions: https://github.com/<YOUR-USER>/<YOUR-REPO>/actions"
 echo ""
 
 # ------------------------------------------------------------------
